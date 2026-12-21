@@ -62,13 +62,9 @@ ribi::QtSimMysteryMachineMenuDialog::~QtSimMysteryMachineMenuDialog() noexcept
 
 void ribi::QtSimMysteryMachineMenuDialog::on_button_start_clicked() noexcept
 {
-  const boost::shared_ptr<QtMysteryMachineCanvas> canvas {
-    new QtMysteryMachineCanvas
-  };
-  assert(canvas);
-  const boost::shared_ptr<QtCanvasDialog> dialog {
-    new QtCanvasDialog(canvas.get())
-  };
+  //The dialog becomes the parent of the canvas, and deletes it
+  QtMysteryMachineCanvas * const canvas{new QtMysteryMachineCanvas};
+  const boost::shared_ptr<QtCanvasDialog> dialog{new QtCanvasDialog(canvas)};
   ShowChild(dialog.get());
 
   //QtSimMysteryMachineMainDialog d;

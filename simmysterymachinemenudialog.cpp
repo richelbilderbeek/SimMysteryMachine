@@ -39,15 +39,10 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 #include "widget.h"
 #pragma GCC diagnostic pop
 
-int ribi::SimMysteryMachineMenuDialog::ExecuteSpecific(const std::vector<std::string>& argv) noexcept
+int ribi::SimMysteryMachineMenuDialog::ExecuteSpecific(const std::vector<std::string>&) noexcept
 {
-  const int argc = static_cast<int>(argv.size());
-  if (argc == 1)
-  {
-    std::cout << GetHelp() << '\n';
-    return 1;
-  }
-  assert(!"TODO");
+  //There is no command-line version (yet), so always show the help
+  std::cout << GetHelp() << '\n';
   return 1;
 }
 

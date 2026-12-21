@@ -197,6 +197,18 @@ void ribi::MysteryMachineWidget::OnResize() noexcept
 
 
 
+void ribi::MysteryMachineWidget::SetGeometry(const Rect& geometry) noexcept
+{
+  Widget::SetGeometry(geometry);
+  OnResize();
+}
+
+void ribi::MysteryMachineWidget::SetGeometry(
+  const double left, const double top, const double width, const double height) noexcept
+{
+  SetGeometry(CreateRect(left,top,width,height));
+}
+
 boost::shared_ptr<ribi::TextCanvas> ribi::MysteryMachineWidget::ToTextCanvas() const noexcept
 {
   return GetMachine()->ToTextCanvas();

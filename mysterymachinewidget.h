@@ -63,6 +63,10 @@ struct MysteryMachineWidget : public Widget
 
   void PressKey(const MysteryMachineKey key) noexcept;
 
+  ///Set the geometry and lay out the parts of the machine
+  void SetGeometry(const Rect& geometry) noexcept;
+  void SetGeometry(const double left, const double top, const double width, const double height) noexcept;
+
   boost::shared_ptr<TextCanvas> ToTextCanvas() const noexcept;
 
   boost::signals2::signal<void()> m_signal_changed;
