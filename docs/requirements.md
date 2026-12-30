@@ -31,7 +31,7 @@ The requirements of these requirements.
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R3.1 | The code is at <https://github.com/richelbilderbeek/SimMysteryMachine> | Done | [1](https://github.com/richelbilderbeek/SimMysteryMachine) |
+| R3.1 | The code is in [a public repository](https://github.com/richelbilderbeek/SimMysteryMachine) | Done | [1](https://github.com/richelbilderbeek/SimMysteryMachine) |
 | R3.2 | Written in C++ | Done | [1](https://github.com/richelbilderbeek/SimMysteryMachine/blob/main/main.cpp) |
 | R3.3 | SimMysteryMachine is free software, with the GPL 3.0 license | Done | [1](https://github.com/richelbilderbeek/SimMysteryMachine/blob/main/LICENSE) |
 
