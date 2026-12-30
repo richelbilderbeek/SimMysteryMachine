@@ -3,3 +3,8 @@ Codecov
 MysteryMachine
 Richèl
 SimMysteryMachine
+CI
+GoatCounter
+Zensical
+ID
+GPL
